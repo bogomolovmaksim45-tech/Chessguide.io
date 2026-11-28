@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Рокировка, взятие на проходе и превращение пешки">
+<title>Особые ходы — CHESS / MANUAL</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+<a href="index.html">♟ CHESS / MANUAL</a>
+<span>СПРАВОЧНИК ИГРОКА</span>
+</header>
+<section class="hero">
+<div class="eyebrow">Шахматы · Практический справочник</div>
+<div class="mark" aria-hidden="true">↔</div>
+<h1>Особые ходы</h1>
+<p>Рокировка, взятие на проходе и превращение пешки</p>
+</section>
+<div class="layout">
+<aside class="side">
+<b>Содержание</b>
+<input class="search" id="site-search" placeholder="Найти тему…">
+<ul>
+<li>
+<a href="index.html">Главная</a>
+</li>
+<li>
+<a href="board.html">Доска</a>
+</li>
+<li>
+<a href="rules.html">Правила</a>
+</li>
+<li>
+<a href="king.html">Король</a>
+</li>
+<li>
+<a href="queen.html">Ферзь</a>
+</li>
+<li>
+<a href="rook.html">Ладья</a>
+</li>
+<li>
+<a href="bishop.html">Слон</a>
+</li>
+<li>
+<a href="knight.html">Конь</a>
+</li>
+<li>
+<a href="pawn.html">Пешка</a>
+</li>
+<li>
+<a href="special.html" class="active">Особые ходы</a>
+</li>
+<li>
+<a href="checkmate.html">Шах и мат</a>
+</li>
+<li>
+<a href="tactics.html">Тактика</a>
+</li>
+<li>
+<a href="strategy.html">Стратегия</a>
+</li>
+<li>
+<a href="notation.html">Нотация</a>
+</li>
+<li>
+<a href="glossary.html">Словарь</a>
+</li>
+</ul>
+</aside>
+<main>
+<h2>Рокировка</h2>
+<p>Рокировка — совместный ход короля и одной из ладей. Король перемещается на две клетки в сторону ладьи, а ладья становится рядом с ним с другой стороны.</p>
+<ul>
+<li>Король и выбранная ладья ещё не должны были ходить.</li>
+<li>Между ними не должно быть фигур.</li>
+<li>Король не должен находиться под шахом.</li>
+<li>Король не проходит через атакуемую клетку и не оказывается на атакуемой клетке.</li>
+</ul>
+<p>Короткая рокировка — O-O, длинная — O-O-O.</p>
+<h2>Взятие на проходе</h2>
+<p>Если пешка соперника с начальной позиции проходит сразу две клетки и оказывается рядом с твоей пешкой, твоя пешка может взять её так, словно та прошла только одну клетку. Это разрешено только следующим ходом — позже возможность исчезает.</p>
+<h2>Превращение пешки</h2>
+<p>Достигнув последней горизонтали, пешка немедленно превращается в ферзя, ладью, слона или коня своего цвета. Не обязательно выбирать ферзя: иногда выгоднее превратиться в коня, чтобы дать шах или избежать пата.</p>
+<div class="warning">Нельзя рокироваться «из шаха» или через шах. Если король когда-либо ходил, вернув его на исходное поле, право рокировки не восстанавливается.</div>
+<div class="quiz">
+<h3>Мини-проверка</h3>
+<p>По каким линиям ходит слон?</p>
+<select id="quiz-answer">
+<option value="">Выбери ответ</option>
+<option value="straight">По вертикалям и горизонталям</option>
+<option value="diag">По диагоналям</option>
+<option value="L">Буквой «Г»</option>
+</select> <button id="quiz-check">Проверить</button>
+<div id="quiz-result" aria-live="polite">
+</div>
+</div>
+<div class="pager">
+<a href="index.html">← На главную</a>
+<a href="glossary.html">К словарю →</a>
+</div>
+</main>
+</div>
+<footer>
+<b>CHESS / MANUAL</b>
+<p>Учебный справочник по классическим шахматам.</p>
+<a href="index.html">Вернуться на главную</a>
+</footer>
+<script src="assets/script.js">
+</script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Как записывать и читать ходы партии">
+<title>Шахматная нотация — CHESS / MANUAL</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+<a href="index.html">♟ CHESS / MANUAL</a>
+<span>СПРАВОЧНИК ИГРОКА</span>
+</header>
+<section class="hero">
+<div class="eyebrow">Шахматы · Практический справочник</div>
+<div class="mark" aria-hidden="true">✎</div>
+<h1>Шахматная нотация</h1>
+<p>Как записывать и читать ходы партии</p>
+</section>
+<div class="layout">
+<aside class="side">
+<b>Содержание</b>
+<input class="search" id="site-search" placeholder="Найти тему…">
+<ul>
+<li>
+<a href="index.html">Главная</a>
+</li>
+<li>
+<a href="board.html">Доска</a>
+</li>
+<li>
+<a href="rules.html">Правила</a>
+</li>
+<li>
+<a href="king.html">Король</a>
+</li>
+<li>
+<a href="queen.html">Ферзь</a>
+</li>
+<li>
+<a href="rook.html">Ладья</a>
+</li>
+<li>
+<a href="bishop.html">Слон</a>
+</li>
+<li>
+<a href="knight.html">Конь</a>
+</li>
+<li>
+<a href="pawn.html">Пешка</a>
+</li>
+<li>
+<a href="special.html">Особые ходы</a>
+</li>
+<li>
+<a href="checkmate.html">Шах и мат</a>
+</li>
+<li>
+<a href="tactics.html">Тактика</a>
+</li>
+<li>
+<a href="strategy.html">Стратегия</a>
+</li>
+<li>
+<a href="notation.html" class="active">Нотация</a>
+</li>
+<li>
+<a href="glossary.html">Словарь</a>
+</li>
+</ul>
+</aside>
+<main>
+<p>В алгебраической нотации ход записывается буквой фигуры и координатой клетки назначения. Пешечный ход записывают только координатой.</p>
+<table>
+<tr>
+<th>Фигура</th>
+<th>Обозначение</th>
+</tr>
+<tr>
+<td>Король</td>
+<td>K</td>
+</tr>
+<tr>
+<td>Ферзь</td>
+<td>Q</td>
+</tr>
+<tr>
+<td>Ладья</td>
+<td>R</td>
+</tr>
+<tr>
+<td>Слон</td>
+<td>B</td>
+</tr>
+<tr>
+<td>Конь</td>
+<td>N</td>
+</tr>
+<tr>
+<td>Пешка</td>
+<td>Без буквы</td>
+</tr>
+</table>
+<p>
+<b>e4</b> — пешка пошла на e4; <b>Nf3</b> — конь пошёл на f3; <b>Bxe6</b> — слон взял фигуру на e6.</p>
+<h2>Символы</h2>
+<ul>
+<li>
+<b>x</b> — взятие.</li>
+<li>
+<b>+</b> — шах.</li>
+<li>
+<b>#</b> — мат.</li>
+<li>
+<b>O-O</b> — короткая рокировка.</li>
+<li>
+<b>O-O-O</b> — длинная рокировка.</li>
+<li>
+<b>=Q</b> — превращение в ферзя.</li>
+<li>
+<b>!</b> — сильный ход; <b>?</b> — ошибка (оценочные знаки).</li>
+</ul>
+<p>Пример записи: 1. e4 e5 2. Nf3 Nc6. Ходы белых и чёрных записываются парами.</p>
+<div class="quiz">
+<h3>Мини-проверка</h3>
+<p>По каким линиям ходит слон?</p>
+<select id="quiz-answer">
+<option value="">Выбери ответ</option>
+<option value="straight">По вертикалям и горизонталям</option>
+<option value="diag">По диагоналям</option>
+<option value="L">Буквой «Г»</option>
+</select> <button id="quiz-check">Проверить</button>
+<div id="quiz-result" aria-live="polite">
+</div>
+</div>
+<div class="pager">
+<a href="index.html">← На главную</a>
+<a href="glossary.html">К словарю →</a>
+</div>
+</main>
+</div>
+<footer>
+<b>CHESS / MANUAL</b>
+<p>Учебный справочник по классическим шахматам.</p>
+<a href="index.html">Вернуться на главную</a>
+</footer>
+<script src="assets/script.js">
+</script>
+</body>
+</html>
